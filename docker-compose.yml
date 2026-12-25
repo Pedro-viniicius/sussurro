@@ -74,7 +74,7 @@ services:
   s3-init:
     # Cria o bucket de mídia de forma idempotente e termina com código 0.
     # Tenta por até ~20 s caso o filer ainda esteja terminando de subir.
-    image: amazon/aws-cli:2.39.5@sha256:0cea63506f28774b70b1a3dd1934f49bc202d9784dee23370acc81438e8d0292
+    image: amazon/aws-cli:2.43.7@sha256:7c55c4b0a46756763006bc78766dcbcbb30f1642f26a5ec73b31af255bff12bd
     depends_on:
       seaweedfs:
         condition: service_healthy
